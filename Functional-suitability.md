@@ -1,8 +1,8 @@
 One of the most important characteristics that forms some of the underlying basis for other characteristics is functional suitability. Functional suitability determines how well a system meets the needs of the user under certain scenarios. Functional suitability is composed of three sub-characteristics: functional completeness, functional correctness and functional appropriateness. These considerations encompass the following:
 
-•	How well does the system meet the tasks and the objectives of the user?
-•	How well are the appropriate results provided, meeting certain conditions?
-•	How effectively does the system run the specified tasks on the system?
+* How well does the system meet the tasks and the objectives of the user?
+* How well are the appropriate results provided, meeting certain conditions?
+* How effectively does the system run the specified tasks on the system?
 
 QUALITY ATTRIBUTE/METRIC
 
