@@ -1,4 +1,6 @@
-### POS system
+# People Health Pharmacy - 
+## Sales Reporting and Prediction System (PHP-SRePs)
+
 ===============
  
 ## Project Proposal>>
