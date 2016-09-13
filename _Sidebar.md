@@ -1,4 +1,4 @@
-# People Health Pharmacy - 
+# **People Health Pharmacy**
 ## Sales Reporting and Prediction System (PHP-SRePs)
 
 ===============
