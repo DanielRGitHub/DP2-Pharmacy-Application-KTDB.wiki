@@ -1,1 +1,1 @@
-Welcome to the DP2-Pharmacy-Application-KTDB wiki!
+# **Welcome to the People Health Pharmacy - Sales Reporting and Prediction System's (PHP-SRePs) wiki!**
