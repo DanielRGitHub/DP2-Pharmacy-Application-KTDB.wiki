@@ -23,3 +23,4 @@
 
 ========
 - [[Wireframes]]
+- [[Class Diagram]]
